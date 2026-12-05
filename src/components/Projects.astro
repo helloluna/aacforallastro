@@ -1,19 +1,3 @@
----
-/*
-  src/components/Projects.astro
-  统一所有图片的视觉容器风格，使插画与实拍图、截图都一致美观。
-*/
-
-const images = [
-  { src: "/assets/aac-1.jpg", alt: "Tablet and case" },               // 设备实拍
-  { src: "/assets/aac-5.png", alt: "Two people using AAC tablet" }, // 插画1
-  { src: "/assets/aac-2.jpg", alt: "Child and adult using AAC app" }, // 插画2
-  { src: "/assets/aac-3.png", alt: "Child with dinosaur and AAC board" }, // 插画3
-  { src: "/assets/aac-4.jpg", alt: "Protective case set" },            // 设备图
-  { src: "/assets/aac-6.png", alt: "Peoplpe using AAC" },   // AAC 界面（如你有上传）
-];
----
-
 <section
   class="relative overflow-hidden bg-foreground w-full max-w-screen-2xl text-center flex flex-col justify-center items-center gap-10 px-4 py-24 sm:py-24 select-none"
 >
@@ -21,15 +5,9 @@ const images = [
   Every family deserves a real, accessible AAC solution.
 </h2>
 <p class="w-full max-w-xl bg-clip-text text-transparent bg-gradient-to-b from-background via-background to-muted-foreground sm:text-center text-normal sm:text-lg md:text-xl font-light tracking-tighter text-balance">
-  Each $110 set includes a Samsung Galaxy Tab Active 3 (128GB), rugged shockproof case (with hand and shoulder straps), and screen protector — fully pre-installed with free open-source AAC apps like Cboard, Jellow, Jabtalk and more. Setup is ready for immediate use.  
-  <br class="hidden sm:block" />
-  Shipping Australia-wide is available for $15.
-  <br class="hidden sm:block" />
-  <strong>This project is only for families with specific AAC needs.</strong> Companion Card holders preferred. Not for general tech use or resale.
-  <br class="hidden sm:block" />
-  This is a <em>personal, non-commercial, and volunteer-driven</em> initiative — designed to help families access communication tools, not entertainment devices.
-  <br class="hidden sm:block" />
-  See real device photos on the <a href="/apk" class="underline underline-offset-2 hover:text-blue-600 transition">Download</a> page.
+  We prepare Samsung Galaxy Tab Active3 Android tablets for people with communication support needs.
+  Ask about current pricing, tablet availability and which accessories come with the device.
+  <a href="/apk/#tablets" class="underline underline-offset-2">See tablet details and photos</a>.
 </p>
 
   <div class="z-10 w-full grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -42,8 +20,7 @@ const images = [
         AAC For All Device Kit
       </h3>
       <p class="text-muted-foreground text-sm md:text-base font-light text-balance">
-        Rugged Samsung Galaxy Tab Active 3 tablet, new shockproof case (with hand/shoulder straps), and pre-installed screen protector.
-        <br />Suited for non-speaking or autistic children — durable, portable, ready for real-life use at home, school, or in the community.
+        A rugged Android touchscreen tablet for exploring AAC at home, at school or in the community.
       </p>
     </article>
 
@@ -55,7 +32,7 @@ const images = [
         Real Families. Real Voices.
       </h3>
       <p class="text-muted-foreground text-sm md:text-base font-light text-balance">
-        All children deserve a voice. AAC enables connection, choice and participation.
+        Everyone deserves a way to communicate. AAC enables connection, choice and participation.
       </p>
     </article>
 
@@ -85,13 +62,13 @@ const images = [
 
     <article class="bg-dark-card border border-dark-border rounded-[1.2rem] p-6 flex flex-col items-center gap-4 shadow">
       <div class="aac-img-card">
-        <img src="/assets/aac-6.png" alt="Peoplpe using AAC" loading="lazy" />
+        <img src="/assets/aac-6.png" alt="People using AAC" loading="lazy" />
       </div>
       <h3 class="sm:text-xl md:text-2xl font-medium tracking-tighter text-pretty bg-clip-text text-transparent bg-gradient-to-br from-background via-background to-secondary mt-2">
         Ready for Life
       </h3>
       <p class="text-muted-foreground text-sm md:text-base font-light text-balance">
-        Every device includes a case and accessories for real-life use.
+        Ask about protective cases, straps and screen protectors when you enquire.
       </p>
     </article>
 
@@ -103,7 +80,7 @@ const images = [
         Easy To Use
       </h3>
       <p class="text-muted-foreground text-sm md:text-base font-light text-balance">
-        All tablets come pre-installed with free, open-source AAC apps—no Google account required.
+        Explore AAC apps on a compatible device you already own.
       </p>
     </article>
   </div>
