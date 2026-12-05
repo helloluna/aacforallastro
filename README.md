@@ -1,6 +1,6 @@
 AAC For All – Free AAC Tablet & App Resource
 
-A non-profit project providing low-cost Android AAC tablets and free, open-source communication apps for non-speaking and autistic children.
+A parent-led project sharing affordable Android AAC tablets and communication app resources for children and adults with communication support needs.
 This website aims to make Augmentative and Alternative Communication (AAC) more accessible for families who need it most.
 
 ⸻

@@ -1,7 +1,7 @@
 ---
 const {
   title = "AAC For All",
-  description = "Low-cost Android AAC tablets and free open-source communication apps. A non-profit project supporting non-speaking and autistic kids and their families.",
+  description = "Affordable Android AAC tablets and practical resources for children and adults with communication support needs.",
   ogImage = "/assets/hero-bg.jpg",
   canonical = "https://aacforall.org",
 } = Astro.props;
@@ -83,6 +83,11 @@ const {
       font-family: "Geist", system-ui, sans-serif;
       @apply bg-background text-foreground;
     }
+  }
+
+  a:focus-visible, summary:focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 3px;
   }
 
   .perfect-shadow {

@@ -1,34 +1,6 @@
 ---
 import Image from "astro/components/Image.astro";
 
-/*
-  src/components/Stack.astro
-  “Free AAC Apps” section with clear, working links and a cleaner layout.
-*/
-
-const apps = [
-  {
-    name: "Cboard AAC",
-    description: "Symbol/phrase board, multi‐language",
-    file: "Cboard_AAC_1.33.0.apk",
-  },
-  {
-    name: "JABtalk",
-    description: "Simple voice output, custom boards",
-    file: "JABtalk_5.3.2.apk",
-  },
-  {
-    name: "Jellow Basic AAC Communicator",
-    description: "Child‐friendly, symbol communicator",
-    file: "Jellow_Basic_AAC_Communicator_4.1.2.apk",
-  },
-  {
-    name: "LetMeTalk",
-    description: "Large vocabulary, easy to use",
-    file: "LetMeTalk_1.4.29.apk",
-  },
-];
-
 const logos = [
   { src: "/assets/aac-9.png", alt: "we" },
   { src: "/assets/aac-8.png", alt: "love" },
@@ -47,16 +19,15 @@ const logos = [
     <h2
       class="text-3xl font-semibold tracking-tight text-pretty sm:text-4xl lg:text-5xl"
     >
-      Free AAC Apps — Ready to Download
+      Find an AAC app
     </h2>
     <p class="mt-4 text-lg text-muted-foreground">
-      No Google Play required.<br />
-      Direct APK downloads for modern Android tablets.
+      Explore picture boards, full communication systems, quick choices and typing apps.
     </p>
   </div>
 
   <!-- Logos carousel (optional) -->
-  <div class="mt-12 flex justify-center overflow-hidden">
+  <div class="mt-12 flex justify-center overflow-hidden" aria-hidden="true">
     <div class="flex animate-slide-logos space-x-10">
       {logos.map((logo) => (
         <div
@@ -89,58 +60,13 @@ const logos = [
     </div>
   </div>
 
-  <!-- APK download list -->
-  <div class="mx-auto mt-16 max-w-xl">
-    <ul class="space-y-6">
-      {apps.map((app) => (
-        <li class="flex items-start space-x-4">
-          <svg
-            class="mt-1 h-6 w-6 flex-none text-primary"
-            xmlns="http://www.w3.org/2000/svg"
-            fill="none"
-            viewBox="0 0 24 24"
-            stroke="currentColor"
-          >
-            <path
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              stroke-width="2"
-              d="M4 16v-8l8 4-8 4zm16 0V8l-8 4 8 4z"
-            />
-          </svg>
-          <div>
-            <a
-              href={`/apk/${encodeURIComponent(app.file)}`}
-              download
-              class="text-lg font-medium text-primary hover:underline"
-            >
-              {app.name}
-            </a>
-            <p class="mt-1 text-base text-muted-foreground">
-              {app.description} &mdash; Click to download APK
-            </p>
-          </div>
-        </li>
-      ))}
-    </ul>
-
-    <!-- PDF Guides -->
-    <div class="mt-12 flex flex-wrap items-center justify-center space-x-6 space-y-4">
-      <a
-        href="/assets/AAC_App_Installation_Guide.pdf"
-        target="_blank"
-        class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-sm font-medium text-white shadow hover:bg-secondary transition"
-      >
-        📖 Download Installation Guide (PDF)
-      </a>
-      <a
-        href="/assets/How_to_Pin_App_Samsung_Tab_Active3.pdf"
-        target="_blank"
-        class="inline-flex items-center rounded-md bg-primary px-6 py-3 text-sm font-medium text-white shadow hover:bg-secondary transition"
-      >
-        🔒 How to Pin an App (PDF)
-      </a>
-    </div>
+  <div class="mt-12 flex flex-wrap items-center justify-center gap-4">
+    <a href="/apk/" class="rounded-md bg-primary px-6 py-3 text-sm font-medium text-white shadow">
+      Read the AAC App Guide
+    </a>
+    <a href="/apk/#setup" class="rounded-md bg-primary px-6 py-3 text-sm font-medium text-white shadow">
+      Getting Started
+    </a>
   </div>
 </section>
 
@@ -156,6 +82,12 @@ const logos = [
   }
   .animate-slide-logos {
     animation: slide-logos 20s linear infinite;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .animate-slide-logos {
+      animation: none;
+    }
   }
 
   /* Gradual fade‐out at edges */
